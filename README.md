@@ -4,6 +4,10 @@
 
 基于[Flux Schnell](https://huggingface.co/spaces/black-forest-labs/flux-1-schnell)模型的MCP图像生成服务器。
 
+<a href="https://glama.ai/mcp/servers/@m-mcp/flux-schnell-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@m-mcp/flux-schnell-server/badge" alt="Flux Schnell Server MCP server" />
+</a>
+
 ## 功能特点
 
 - 提供基于MCP协议的图像生成API
